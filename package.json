@@ -1,0 +1,27 @@
+{
+  "name": "smart-gas-leak-detection-system",
+  "version": "1.0.0",
+  "description": "Industrial SCADA-grade Smart Gas Leak Detection System with IoT Integration, AI Predictions, WebSockets, and Emergency Controls",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node server/server.js",
+    "client": "npm --prefix client start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "test": "node server/tests/run_tests.js"
+  },
+  "keywords": [
+    "gas-leak-detection",
+    "iot",
+    "scada",
+    "esp32",
+    "arduino",
+    "raspberry-pi",
+    "ai-prediction",
+    "react",
+    "express",
+    "websockets"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "gasguard-server",
+  "version": "1.0.0",
+  "description": "Backend API & WebSockets server for Smart Gas Leak Detection System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run_tests.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3"
+  }
+}

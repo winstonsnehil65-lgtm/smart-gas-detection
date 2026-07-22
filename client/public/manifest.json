@@ -1,0 +1,15 @@
+{
+  "short_name": "GasGuard",
+  "name": "GasGuard SCADA Gas Leak System",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0B0F19",
+  "theme_color": "#06B6D4",
+  "display": "standalone"
+}
